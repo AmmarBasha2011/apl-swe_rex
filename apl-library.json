@@ -1,0 +1,20 @@
+{
+  "name": "swe_rex",
+  "package": "swe-rex",
+  "version": "1.0.0",
+  "title": "مكتبة swe_rex — مكتبة swerex للغة APL للغة APL",
+  "description": "مكتبة swerex للغة APL. كلمات عربية للغة APL تلف حزمة swerex.",
+  "entry": "swe_rex_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "swe-rex"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "swe_rex"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-swe_rex"
+}
